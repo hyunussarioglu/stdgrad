@@ -8,7 +8,7 @@ Use `import stdgrad as sg`. All the names below are available directly on
 This reference tracks the main branch. Run `print(sg.__version__)` to
 check your installed version. The [installation guide](index.md#install)
 lists version requirements. The [debugging guide](debugging.md) covers
-the additions in the unreleased 0.3.0.
+the additions in 0.3.0 and later.
 
 | Topic | Public names |
 | --- | --- |

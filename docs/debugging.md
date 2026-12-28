@@ -1,6 +1,6 @@
 # Debugging and training insights
 
-These tools are part of the unreleased 0.3.0. From a [source checkout](https://github.com/hyunussarioglu/stdgrad#install-from-source),
+These tools require StdGrad 0.3.0 or later. From a [source checkout](https://github.com/hyunussarioglu/stdgrad#install-from-source),
 run the [worked example](https://github.com/hyunussarioglu/stdgrad/blob/main/examples/debug_training.py)
 to inspect one batch and plot a full run.
 

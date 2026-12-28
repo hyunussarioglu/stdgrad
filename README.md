@@ -19,10 +19,9 @@ python -c "import stdgrad as sg; print(sg.__version__)"
 ```
 
 The five-minute example works with 0.1.0 and later. Model summaries,
-seed helpers and progress callbacks require 0.2.0 or later. To try the
-[debugging tools](docs/debugging.md) in the unreleased 0.3.0,
-[install from source](#install-from-source). Existing 0.1.0 and 0.2.0
-checkpoints work without conversion.
+seed helpers and progress callbacks require 0.2.0 or later. The
+[debugging tools](docs/debugging.md) require 0.3.0 or later. Existing
+0.1.0 and 0.2.0 checkpoints work without conversion.
 
 ### Train your first model in five minutes
 

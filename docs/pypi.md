@@ -10,9 +10,9 @@ with Python 3.10 or newer and has no required third-party dependencies.
 python -m pip install --upgrade stdgrad
 ```
 
-Version 0.2.0 adds [model summaries](https://hyunussarioglu.github.io/stdgrad/modules/#inspect-a-model),
-seed helpers, progress callbacks and type hints for editors. Checkpoints
-from 0.1.0 work without conversion.
+Version 0.3.0 adds [debugging tools](https://hyunussarioglu.github.io/stdgrad/debugging/)
+for gradient checks, anomaly detection, layer hooks and learning curves.
+Checkpoints from 0.1.0 and 0.2.0 work without conversion.
 
 ## Differentiate a batch
 

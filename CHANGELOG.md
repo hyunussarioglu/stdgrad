@@ -3,6 +3,8 @@
 This file tracks user-visible changes. See the [release guide](docs/releasing.md)
 for versioning and the steps to build and verify a distribution.
 
+## Unreleased
+
 ## 0.3.0 (2026-12-28)
 
 Follow the [debugging guide](docs/debugging.md) or run

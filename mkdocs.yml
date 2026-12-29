@@ -14,6 +14,7 @@ validation:
 
 nav:
   - Getting started: index.md
+  - Inside loss.backward(): inside-backward.md
   - Debugging and training insights: debugging.md
   - API reference:
       - All public names: api.md

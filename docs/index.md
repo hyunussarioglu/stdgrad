@@ -66,6 +66,7 @@ change, or [follow one update](api.md#follow-one-update) without the training lo
 
 ## Go further
 
+- [See inside `loss.backward()`](inside-backward.md) and compare one update with PyTorch.
 - [Inspect a model](modules.md#inspect-a-model) to check parameter shapes and counts.
 - [Repeat an experiment](reproducibility.md) with separate seeds for weights and data order.
 - [Train a classifier in Jupyter](https://github.com/hyunussarioglu/stdgrad/blob/main/examples/notebook_tutorial.ipynb) and restart it from a checkpoint.

@@ -47,6 +47,8 @@ print(round(prediction, 2))
 The model prints `7.0` for `x = 3`. Add `verbose=True` to `fit` to watch the
 loss fall. To see how one update works, [follow a gradient](docs/index.md#follow-a-gradient)
 or [step through the optimizer](docs/api.md#follow-one-update).
+If you already use PyTorch, [follow one backward pass](docs/inside-backward.md)
+through the calculation and compare the two libraries.
 
 ### Install from source
 
@@ -934,6 +936,7 @@ included in the source archive. The wheel installs just the library.
 | `python -m examples.debug_training` | Check gradients, inspect a batch and save a loss chart. |
 | `python -m examples.basic_usage` | Compare model predictions before and after training. |
 | `python -m examples.autograd_graph` | Print the DOT graph for a shared bias. |
+| `python -m examples.backward_step` | Trace one backward pass and SGD update. |
 | `python -m examples.broadcasting_edge_cases` | Inspect broadcasting rules and shape errors. |
 | `python -m examples.char_lm` | Generate characters with a causal Transformer. |
 | `python -m examples.digits` | Classify 8×8 digits from unseen writers. |

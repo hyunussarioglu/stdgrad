@@ -5,6 +5,11 @@ for versioning and the steps to build and verify a distribution.
 
 ## Unreleased
 
+### Added
+
+- A guided backward-pass lesson with a runnable one-step example and an
+  optional PyTorch comparison.
+
 ## 0.3.0 (2026-12-28)
 
 Follow the [debugging guide](docs/debugging.md) or run
